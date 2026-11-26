@@ -21,9 +21,27 @@ Protótipo conceitual de site institucional para engenharia elétrica e energia 
 
 - **[Demonstração online](https://luft-engenharia-redesign.vercel.app/)**
 
-**Tecnologias:** Next.js, React, TypeScript e Tailwind CSS. Repositório de código a publicar.
+**Tecnologias:** Next.js, React, TypeScript e Tailwind CSS. [Código e estudo de caso](https://github.com/oWesleyAquino/luft-engenharia-redesign).
 
 > Ambos são **estudos independentes de redesign para portfólio**. Não representam sites oficiais, contratos ou endosso das empresas mencionadas.
+
+<!-- PORTFOLIO-PUBLICADO-INICIO -->
+## Aplicações publicadas
+
+Versões aprovadas visualmente e verificadas em produção em 26/11/2026.
+
+| Aplicação | Natureza | Tecnologias |
+| --- | --- | --- |
+| [Acordare](https://acordare-redesign.vercel.app) | Redesign conceitual de site institucional | Next.js, React e TypeScript |
+| [LUFT Engenharia](https://luft-engenharia-redesign.vercel.app) | Redesign conceitual com simulador demonstrativo | Next.js, React, TypeScript e Tailwind CSS |
+| [Fluxora](https://fluxora-alpha.vercel.app) | Protótipo SaaS com dados e autenticação demonstrativos | Next.js, React e TypeScript |
+| [Okeizitos](https://okeizitos-home-v1-preview.vercel.app) | Protótipo de catálogo B2B; canal de pedidos em configuração | Next.js, React e TypeScript |
+| [Mobiju — site](https://mobiju-onepage-conceito.vercel.app) | Site conceitual de mobilidade | HTML, CSS e JavaScript |
+| [Mobiju — motorista](https://mobiju-motorista-conceito.vercel.app) | Simulação local; sem despacho, GPS ou recebimento reais | HTML, CSS e JavaScript |
+| [Mobiju — passageiro](https://mobiju-passageiro-conceito.vercel.app) | Simulação local; sem chamada, cobrança ou geolocalização reais | HTML, CSS e JavaScript |
+
+Em homologação de acesso público: Átrio, Mellow, Studio Cromma e Pets. Os estudos conceituais não representam contratos, endosso ou resultados comerciais. Safari real, dispositivos físicos, leitores de tela e métricas de campo permanecem pendentes.
+<!-- PORTFOLIO-PUBLICADO-FIM -->
 
 ## Áreas de atuação
 
